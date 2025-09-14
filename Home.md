@@ -1,4 +1,4 @@
-# Proyecto de Business Intelligence
+# Proyecto 1
 
 ## 📓 Etapa 1 del proyecto
 A continuación se encuentra el notebook donde se realizó la primera etapa del proyecto:  

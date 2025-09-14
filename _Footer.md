@@ -1,1 +1,0 @@
-[proyecto1.ipynb](https://github.com/aneira3/Proyecto-BI/blob/main/proyecto1.ipynb)

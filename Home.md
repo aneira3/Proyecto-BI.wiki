@@ -5,7 +5,7 @@ A continuación se encuentra el notebook donde se realizó el laboratorio de agr
 [lab2.ipynb](https://github.com/aneira3/Laboratorio2_BI/blob/main/lab2.ipynb)
 ---
 
-## 📊 Resultados del modelo
-Aquí se encuentran los resultados predichos por el mejor modelo:  
+## 📊 Presentación de los resultados del modelo
+Aquí se encuentran las diapositivas del resumen del laboratorio y la selección del mejor modelo:  
 ...
 ---

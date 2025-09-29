@@ -1,7 +1,7 @@
-# Proyecto 1
+# Laboratorio 2: Agrupación
 
-## 📓 Etapa 1 del proyecto
-A continuación se encuentra el notebook donde se realizó la primera etapa del proyecto:  
+## 📓 Notebook ejecutado del laboratorio 2
+A continuación se encuentra el notebook donde se realizó el laboratorio de agrupación:  
 [lab2.ipynb](https://github.com/aneira3/Laboratorio2_BI/blob/main/lab2.ipynb)
 ---
 
